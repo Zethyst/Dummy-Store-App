@@ -22,13 +22,13 @@ DerivedData
 *.xcuserstate
 **/.xcode.env.local
 
+android/gradle.properties
 # Android/IntelliJ
 #
 build/
 .idea
 .gradle
 local.properties
-gradle.properties
 *.iml
 *.hprof
 .cxx/
